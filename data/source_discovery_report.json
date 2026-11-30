@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T10:48:37.530634+00:00",
+  "generated_at": "2026-11-30T12:03:28.877068+00:00",
   "lenders": [
     {
       "lender": "State Bank of India",
@@ -24,13 +24,14 @@
           "url": "https://bankofbaroda.bank.in/loans/home-loan/baroda-home-loan",
           "official_domain": true,
           "source_type": "html",
-          "http_status": null,
-          "usable": false,
-          "reason": "<urlopen error _ssl.c:1129: The handshake operation timed out>"
+          "http_status": 200,
+          "usable": true,
+          "reason": "explicit HOME_LOAN rate evidence parsed",
+          "final_url": "https://bankofbaroda.bank.in/loans/home-loan/baroda-home-loan"
         }
       ],
-      "selected_source": null,
-      "status": "FAILED"
+      "selected_source": "https://bankofbaroda.bank.in/loans/home-loan/baroda-home-loan",
+      "status": "LIVE_VERIFIED"
     },
     {
       "lender": "Punjab National Bank",
@@ -165,14 +166,13 @@
           "url": "https://homeloans.hdfc.bank.in/ps/home-loans-in-india/interest-rates",
           "official_domain": true,
           "source_type": "html",
-          "http_status": 200,
-          "usable": true,
-          "reason": "explicit HOME_LOAN rate evidence parsed",
-          "final_url": "https://homeloans.hdfc.bank.in/ps/home-loans-in-india/interest-rates"
+          "http_status": null,
+          "usable": false,
+          "reason": "The read operation timed out"
         }
       ],
-      "selected_source": "https://homeloans.hdfc.bank.in/ps/home-loans-in-india/interest-rates",
-      "status": "LIVE_VERIFIED"
+      "selected_source": null,
+      "status": "FAILED"
     },
     {
       "lender": "ICICI Bank",

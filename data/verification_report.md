@@ -1,6 +1,6 @@
 # Home Loan Verification Report
 
-Generated: `2026-11-29T10:49:46.539713+00:00`
+Generated: `2026-11-30T12:04:44.487165+00:00`
 
 ## State Bank of India
 - Product: `HOME_LOAN`
@@ -9,19 +9,19 @@ Generated: `2026-11-29T10:49:46.539713+00:00`
 - Rate column: `Effective Rate (ER)`
 - Source: https://sbi.bank.in/web/business/information/interest-rates
 
+## Bank of Baroda
+- Product: `HOME_LOAN`
+- Rate: **7.40%**
+- Exact row: `home loan starting @7.40%`
+- Rate column: `Official home-loan starting-rate statement`
+- Source: https://bankofbaroda.bank.in/loans/home-loan/baroda-home-loan
+
 ## Punjab National Bank
 - Product: `HOME_LOAN`
 - Rate: **8.40%**
 - Exact row: `HOUSING LOAN | FLOATING ROI | 8.55% 8.40% 8.45% 9.05% 8.90% 8.95%`
 - Rate column: `Floating ROI — presently effective rate`
 - Source: https://pnb.bank.in/downloadprocess.aspx?fid=qTs2rpANCFLABEyLLQff2g%3D%3D
-
-## HDFC Bank
-- Product: `HOME_LOAN`
-- Rate: **8.10%**
-- Exact row: `For All Loans* | Policy Repo Rate + 2.60% to 8.05%= 8.10% to 13.55%`
-- Rate column: `Interest Rates (% p.a.) — effective range`
-- Source: https://homeloans.hdfc.bank.in/ps/home-loans-in-india/interest-rates
 
 ## ICICI Bank
 - Product: `HOME_LOAN`
@@ -43,10 +43,6 @@ Generated: `2026-11-29T10:49:46.539713+00:00`
 - Exact row: `Home Loan | 7.65%* to 10.25%*`
 - Rate column: `Effective ROI (p.a.)`
 - Source: https://www.bajajhousingfinance.in/home-loan-interest-rates
-
-## Bank of Baroda
-- Status: **FAILED**
-- Reason: <urlopen error _ssl.c:1129: The handshake operation timed out>
 
 ## Canara Bank
 - Status: **FAILED**
@@ -75,6 +71,10 @@ Generated: `2026-11-29T10:49:46.539713+00:00`
 ## Indian Overseas Bank
 - Status: **FAILED**
 - Reason: HTTP Error 404: 
+
+## HDFC Bank
+- Status: **FAILED**
+- Reason: The read operation timed out
 
 ## Kotak Mahindra Bank
 - Status: **FAILED**
