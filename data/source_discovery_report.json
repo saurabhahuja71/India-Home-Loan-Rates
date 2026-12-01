@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T12:03:28.877068+00:00",
+  "generated_at": "2026-12-01T19:43:55.352125+00:00",
   "lenders": [
     {
       "lender": "State Bank of India",
@@ -40,14 +40,13 @@
           "url": "https://www.pnbindia.in/downloadprocess.aspx?fid=qTs2rpANCFLABEyLLQff2g%3D%3D",
           "official_domain": true,
           "source_type": "html",
-          "http_status": 200,
-          "usable": true,
-          "reason": "explicit HOME_LOAN rate evidence parsed",
-          "final_url": "https://pnb.bank.in/downloadprocess.aspx?fid=qTs2rpANCFLABEyLLQff2g%3D%3D"
+          "http_status": null,
+          "usable": false,
+          "reason": "<urlopen error timed out>"
         }
       ],
-      "selected_source": "https://www.pnbindia.in/downloadprocess.aspx?fid=qTs2rpANCFLABEyLLQff2g%3D%3D",
-      "status": "LIVE_VERIFIED"
+      "selected_source": null,
+      "status": "FAILED"
     },
     {
       "lender": "Canara Bank",
@@ -166,13 +165,14 @@
           "url": "https://homeloans.hdfc.bank.in/ps/home-loans-in-india/interest-rates",
           "official_domain": true,
           "source_type": "html",
-          "http_status": null,
-          "usable": false,
-          "reason": "The read operation timed out"
+          "http_status": 200,
+          "usable": true,
+          "reason": "explicit HOME_LOAN rate evidence parsed",
+          "final_url": "https://homeloans.hdfc.bank.in/ps/home-loans-in-india/interest-rates"
         }
       ],
-      "selected_source": null,
-      "status": "FAILED"
+      "selected_source": "https://homeloans.hdfc.bank.in/ps/home-loans-in-india/interest-rates",
+      "status": "LIVE_VERIFIED"
     },
     {
       "lender": "ICICI Bank",

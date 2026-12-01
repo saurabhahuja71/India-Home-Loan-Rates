@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T12:03:28.877068+00:00",
+  "generated_at": "2026-12-01T19:43:55.352125+00:00",
   "rankings": [
     {
       "profile": "advertised_starting_rate",
@@ -15,12 +15,6 @@
           "rank": 2,
           "lender": "Bank of Baroda",
           "rate": 7.4,
-          "verification_status": "LIVE_VERIFIED"
-        },
-        {
-          "rank": 3,
-          "lender": "Punjab National Bank",
-          "rate": 8.4,
           "verification_status": "LIVE_VERIFIED"
         }
       ],
@@ -38,6 +32,12 @@
         },
         {
           "rank": 2,
+          "lender": "HDFC Bank",
+          "rate": 8.1,
+          "verification_status": "LIVE_VERIFIED"
+        },
+        {
+          "rank": 3,
           "lender": "ICICI Bank",
           "rate": 9.35,
           "verification_status": "LIVE_VERIFIED"
