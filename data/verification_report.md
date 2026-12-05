@@ -1,6 +1,6 @@
 # Home Loan Verification Report
 
-Generated: `2026-12-04T03:28:05.109813+00:00`
+Generated: `2026-12-05T11:01:49.202205+00:00`
 
 ## State Bank of India
 - Product: `HOME_LOAN`
@@ -69,7 +69,7 @@ Generated: `2026-12-04T03:28:05.109813+00:00`
 
 ## Central Bank of India
 - Status: **FAILED**
-- Reason: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1147)>
+- Reason: <urlopen error [Errno -2] Name or service not known>
 
 ## Bank of Maharashtra
 - Status: **FAILED**
