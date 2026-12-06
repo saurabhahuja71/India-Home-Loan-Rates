@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T11:00:59.444256+00:00",
+  "generated_at": "2026-12-06T10:42:13.786091+00:00",
   "rankings": [
     {
       "profile": "advertised_starting_rate",
@@ -15,12 +15,6 @@
           "rank": 2,
           "lender": "Bank of Baroda",
           "rate": 7.4,
-          "verification_status": "LIVE_VERIFIED"
-        },
-        {
-          "rank": 3,
-          "lender": "Punjab National Bank",
-          "rate": 8.4,
           "verification_status": "LIVE_VERIFIED"
         }
       ],
