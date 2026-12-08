@@ -1,6 +1,6 @@
 # Home Loan Verification Report
 
-Generated: `2026-12-07T11:55:22.391836+00:00`
+Generated: `2026-12-08T13:34:33.717440+00:00`
 
 ## State Bank of India
 - Product: `HOME_LOAN`
@@ -18,8 +18,8 @@ Generated: `2026-12-07T11:55:22.391836+00:00`
 
 ## HDFC Bank
 - Product: `HOME_LOAN`
-- Rate: **8.10%**
-- Exact row: `For All Loans* | Policy Repo Rate + 2.60% to 8.05%= 8.10% to 13.55%`
+- Rate: **8.60%**
+- Exact row: `For All Loans* | Policy Repo Rate + 2.60% to 8.05%= 8.60% to 14.05%`
 - Rate column: `Interest Rates (% p.a.) — effective range`
 - Source: https://homeloans.hdfc.bank.in/ps/home-loans-in-india/interest-rates
 
@@ -86,7 +86,7 @@ Generated: `2026-12-07T11:55:22.391836+00:00`
 
 ## IndusInd Bank
 - Status: **FAILED**
-- Reason: No module named 'banks.indusind'
+- Reason: <urlopen error [Errno -2] Name or service not known>
 
 ## Federal Bank
 - Status: **FAILED**
@@ -94,7 +94,7 @@ Generated: `2026-12-07T11:55:22.391836+00:00`
 
 ## YES Bank
 - Status: **FAILED**
-- Reason: HTTP Error 404: Not Found
+- Reason: The read operation timed out
 
 ## RBL Bank
 - Status: **FAILED**
