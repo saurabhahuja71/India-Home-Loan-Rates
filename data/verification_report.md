@@ -1,6 +1,6 @@
 # Home Loan Verification Report
 
-Generated: `2026-12-09T15:16:53.513840+00:00`
+Generated: `2026-12-10T17:08:18.177967+00:00`
 
 ## State Bank of India
 - Product: `HOME_LOAN`
@@ -39,8 +39,8 @@ Generated: `2026-12-09T15:16:53.513840+00:00`
 
 ## Bajaj Housing Finance
 - Product: `HOME_LOAN`
-- Rate: **7.65%**
-- Exact row: `Home Loan | 7.65%* to 10.25%*`
+- Rate: **8.20%**
+- Exact row: `Home Loan | 8.20%* to 10.25%*`
 - Rate column: `Effective ROI (p.a.)`
 - Source: https://www.bajajhousingfinance.in/home-loan-interest-rates
 
