@@ -1,6 +1,6 @@
 # Home Loan Verification Report
 
-Generated: `2026-12-10T17:08:18.177967+00:00`
+Generated: `2026-12-11T18:32:14.947907+00:00`
 
 ## State Bank of India
 - Product: `HOME_LOAN`
@@ -33,7 +33,7 @@ Generated: `2026-12-10T17:08:18.177967+00:00`
 ## Axis Bank
 - Product: `HOME_LOAN`
 - Rate: **8.00%**
-- Exact row: `Cibil Score - 751 and above | REPO + 2.50% to REPO + 3.35% | 8.00% to 8.85% p.a.`
+- Exact row: `Cibil Score - 751 and above | REPO + 2.00% to REPO + 2.85% | 8.00% to 8.85% p.a.`
 - Rate column: `Effective Rate of Interest`
 - Source: https://www.axis.bank.in/loans/home-loan/interest-rates-charges
 
