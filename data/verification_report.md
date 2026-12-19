@@ -1,13 +1,6 @@
 # Home Loan Verification Report
 
-Generated: `2026-12-18T08:38:43.731788+00:00`
-
-## State Bank of India
-- Product: `HOME_LOAN`
-- Rate: **6.65%**
-- Exact row: `HOME LOANS (Term Loans) | CIBIL-linked effective rates | 6.65% 6.75% 6.85% 6.95% 7.15% 6.85%`
-- Rate column: `Effective Rate (ER)`
-- Source: https://sbi.bank.in/web/business/information/interest-rates
+Generated: `2026-12-19T08:21:30.187825+00:00`
 
 ## Bank of Baroda
 - Product: `HOME_LOAN`
@@ -50,6 +43,10 @@ Generated: `2026-12-18T08:38:43.731788+00:00`
 - Exact row: `Home Loan | 8.20%* to 10.25%*`
 - Rate column: `Effective ROI (p.a.)`
 - Source: https://www.bajajhousingfinance.in/home-loan-interest-rates
+
+## State Bank of India
+- Status: **FAILED**
+- Reason: <urlopen error [Errno 101] Network is unreachable>
 
 ## Canara Bank
 - Status: **FAILED**
