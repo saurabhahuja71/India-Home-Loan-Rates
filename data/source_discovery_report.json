@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T09:24:51.537148+00:00",
+  "generated_at": "2026-12-22T09:22:03.411092+00:00",
   "lenders": [
     {
       "lender": "State Bank of India",
@@ -8,13 +8,14 @@
           "url": "https://sbi.co.in/web/business/information/interest-rates",
           "official_domain": true,
           "source_type": "html",
-          "http_status": null,
-          "usable": false,
-          "reason": "<urlopen error [Errno 101] Network is unreachable>"
+          "http_status": 200,
+          "usable": true,
+          "reason": "explicit HOME_LOAN rate evidence parsed",
+          "final_url": "https://sbi.bank.in/web/business/information/interest-rates"
         }
       ],
-      "selected_source": null,
-      "status": "FAILED"
+      "selected_source": "https://sbi.co.in/web/business/information/interest-rates",
+      "status": "LIVE_VERIFIED"
     },
     {
       "lender": "Bank of Baroda",
@@ -23,14 +24,13 @@
           "url": "https://bankofbaroda.bank.in/loans/home-loan/baroda-home-loan",
           "official_domain": true,
           "source_type": "html",
-          "http_status": 200,
-          "usable": true,
-          "reason": "explicit HOME_LOAN rate evidence parsed",
-          "final_url": "https://bankofbaroda.bank.in/loans/home-loan/baroda-home-loan"
+          "http_status": null,
+          "usable": false,
+          "reason": "<urlopen error timed out>"
         }
       ],
-      "selected_source": "https://bankofbaroda.bank.in/loans/home-loan/baroda-home-loan",
-      "status": "LIVE_VERIFIED"
+      "selected_source": null,
+      "status": "FAILED"
     },
     {
       "lender": "Punjab National Bank",
@@ -198,13 +198,13 @@
           "official_domain": true,
           "source_type": "html",
           "http_status": 200,
-          "usable": true,
-          "reason": "explicit HOME_LOAN rate evidence parsed",
+          "usable": false,
+          "reason": "Axis explicit home-loan CIBIL/rate row not found",
           "final_url": "https://www.axis.bank.in/loans/home-loan/interest-rates-charges"
         }
       ],
-      "selected_source": "https://www.axis.bank.in/loans/home-loan/interest-rates-charges",
-      "status": "LIVE_VERIFIED"
+      "selected_source": null,
+      "status": "FAILED"
     },
     {
       "lender": "Kotak Mahindra Bank",

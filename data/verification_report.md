@@ -1,13 +1,13 @@
 # Home Loan Verification Report
 
-Generated: `2026-12-21T09:26:23.902101+00:00`
+Generated: `2026-12-22T09:23:32.389743+00:00`
 
-## Bank of Baroda
+## State Bank of India
 - Product: `HOME_LOAN`
-- Rate: **7.40%**
-- Exact row: `home loan starting @7.40%`
-- Rate column: `Official home-loan starting-rate statement`
-- Source: https://bankofbaroda.bank.in/loans/home-loan/baroda-home-loan
+- Rate: **6.65%**
+- Exact row: `HOME LOANS (Term Loans) | CIBIL-linked effective rates | 6.65% 6.75% 6.85% 6.95% 7.15% 6.85%`
+- Rate column: `Effective Rate (ER)`
+- Source: https://sbi.bank.in/web/business/information/interest-rates
 
 ## Punjab National Bank
 - Product: `HOME_LOAN`
@@ -30,13 +30,6 @@ Generated: `2026-12-21T09:26:23.902101+00:00`
 - Rate column: `Rate of Interest`
 - Source: https://www.icici.bank.in/personal-banking/loans/home-loan/interest-rates
 
-## Axis Bank
-- Product: `HOME_LOAN`
-- Rate: **8.00%**
-- Exact row: `Cibil Score - 751 and above | REPO + 2.00% to REPO + 2.85% | 8.00% to 8.85% p.a.`
-- Rate column: `Effective Rate of Interest`
-- Source: https://www.axis.bank.in/loans/home-loan/interest-rates-charges
-
 ## Bajaj Housing Finance
 - Product: `HOME_LOAN`
 - Rate: **8.20%**
@@ -44,9 +37,9 @@ Generated: `2026-12-21T09:26:23.902101+00:00`
 - Rate column: `Effective ROI (p.a.)`
 - Source: https://www.bajajhousingfinance.in/home-loan-interest-rates
 
-## State Bank of India
+## Bank of Baroda
 - Status: **FAILED**
-- Reason: <urlopen error [Errno 101] Network is unreachable>
+- Reason: <urlopen error timed out>
 
 ## Canara Bank
 - Status: **FAILED**
@@ -75,6 +68,10 @@ Generated: `2026-12-21T09:26:23.902101+00:00`
 ## Indian Overseas Bank
 - Status: **FAILED**
 - Reason: HTTP Error 404: 
+
+## Axis Bank
+- Status: **FAILED**
+- Reason: Axis explicit home-loan CIBIL/rate row not found
 
 ## Kotak Mahindra Bank
 - Status: **FAILED**

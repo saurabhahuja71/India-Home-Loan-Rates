@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T09:24:51.537148+00:00",
+  "generated_at": "2026-12-22T09:22:03.411092+00:00",
   "rankings": [
     {
       "profile": "advertised_starting_rate",
@@ -7,8 +7,8 @@
       "ranking": [
         {
           "rank": 1,
-          "lender": "Bank of Baroda",
-          "rate": 7.4,
+          "lender": "State Bank of India",
+          "rate": 6.65,
           "verification_status": "LIVE_VERIFIED"
         },
         {
@@ -26,18 +26,12 @@
       "ranking": [
         {
           "rank": 1,
-          "lender": "Axis Bank",
-          "rate": 8.0,
-          "verification_status": "LIVE_VERIFIED"
-        },
-        {
-          "rank": 2,
           "lender": "HDFC Bank",
           "rate": 8.6,
           "verification_status": "LIVE_VERIFIED"
         },
         {
-          "rank": 3,
+          "rank": 2,
           "lender": "ICICI Bank",
           "rate": 9.35,
           "verification_status": "LIVE_VERIFIED"
