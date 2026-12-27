@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T08:54:37.988475+00:00",
+  "generated_at": "2026-12-27T09:13:29.302503+00:00",
   "lenders": [
     {
       "lender": "State Bank of India",
@@ -40,9 +40,10 @@
           "url": "https://www.pnbindia.in/downloadprocess.aspx?fid=qTs2rpANCFLABEyLLQff2g%3D%3D",
           "official_domain": true,
           "source_type": "html",
-          "http_status": null,
+          "http_status": 500,
           "usable": false,
-          "reason": "<urlopen error timed out>"
+          "reason": "HTTP Error 500: Internal Server Error",
+          "final_url": "https://www.pnbindia.in/downloadprocess.aspx?fid=qTs2rpANCFLABEyLLQff2g%3D%3D"
         }
       ],
       "selected_source": null,
