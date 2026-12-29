@@ -1,6 +1,6 @@
 # Home Loan Verification Report
 
-Generated: `2026-12-28T10:09:03.452464+00:00`
+Generated: `2026-12-29T09:54:00.252798+00:00`
 
 ## State Bank of India
 - Product: `HOME_LOAN`
@@ -39,7 +39,7 @@ Generated: `2026-12-28T10:09:03.452464+00:00`
 
 ## Punjab National Bank
 - Status: **FAILED**
-- Reason: HTTP Error 404: Not Found
+- Reason: <urlopen error timed out>
 
 ## Canara Bank
 - Status: **FAILED**
