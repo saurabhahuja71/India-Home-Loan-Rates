@@ -1,6 +1,6 @@
 # Home Loan Verification Report
 
-Generated: `2026-12-29T09:54:00.252798+00:00`
+Generated: `2026-12-30T09:44:04.422759+00:00`
 
 ## State Bank of India
 - Product: `HOME_LOAN`
@@ -8,13 +8,6 @@ Generated: `2026-12-29T09:54:00.252798+00:00`
 - Exact row: `HOME LOANS (Term Loans) | CIBIL-linked effective rates | 6.65% 6.75% 6.85% 6.95% 7.15% 6.85%`
 - Rate column: `Effective Rate (ER)`
 - Source: https://sbi.bank.in/web/business/information/interest-rates
-
-## Bank of Baroda
-- Product: `HOME_LOAN`
-- Rate: **7.40%**
-- Exact row: `home loan starting @7.40%`
-- Rate column: `Official home-loan starting-rate statement`
-- Source: https://bankofbaroda.bank.in/loans/home-loan/baroda-home-loan
 
 ## HDFC Bank
 - Product: `HOME_LOAN`
@@ -37,13 +30,17 @@ Generated: `2026-12-29T09:54:00.252798+00:00`
 - Rate column: `Effective ROI (p.a.)`
 - Source: https://www.bajajhousingfinance.in/home-loan-interest-rates
 
+## Bank of Baroda
+- Status: **FAILED**
+- Reason: The read operation timed out
+
 ## Punjab National Bank
 - Status: **FAILED**
 - Reason: <urlopen error timed out>
 
 ## Canara Bank
 - Status: **FAILED**
-- Reason: HTTP Error 403: Forbidden
+- Reason: No module named 'banks.canara'
 
 ## Union Bank of India
 - Status: **FAILED**
