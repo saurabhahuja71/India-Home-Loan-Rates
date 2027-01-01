@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T09:43:27.702829+00:00",
+  "generated_at": "2027-01-01T10:01:24.546112+00:00",
   "lenders": [
     {
       "lender": "State Bank of India",
@@ -24,14 +24,13 @@
           "url": "https://bankofbaroda.bank.in/loans/home-loan/baroda-home-loan",
           "official_domain": true,
           "source_type": "html",
-          "http_status": 200,
-          "usable": true,
-          "reason": "explicit HOME_LOAN rate evidence parsed",
-          "final_url": "https://bankofbaroda.bank.in/loans/home-loan/baroda-home-loan"
+          "http_status": null,
+          "usable": false,
+          "reason": "<urlopen error timed out>"
         }
       ],
-      "selected_source": "https://bankofbaroda.bank.in/loans/home-loan/baroda-home-loan",
-      "status": "LIVE_VERIFIED"
+      "selected_source": null,
+      "status": "FAILED"
     },
     {
       "lender": "Punjab National Bank",
@@ -42,7 +41,7 @@
           "source_type": "html",
           "http_status": null,
           "usable": false,
-          "reason": "<urlopen error timed out>"
+          "reason": "<urlopen error [Errno -2] Name or service not known>"
         }
       ],
       "selected_source": null,

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T09:43:27.702829+00:00",
+  "generated_at": "2027-01-01T10:01:24.546112+00:00",
   "rankings": [
     {
       "profile": "advertised_starting_rate",
@@ -9,12 +9,6 @@
           "rank": 1,
           "lender": "State Bank of India",
           "rate": 6.65,
-          "verification_status": "LIVE_VERIFIED"
-        },
-        {
-          "rank": 2,
-          "lender": "Bank of Baroda",
-          "rate": 7.4,
           "verification_status": "LIVE_VERIFIED"
         }
       ],
